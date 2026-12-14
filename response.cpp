@@ -2,6 +2,7 @@
 #include <stdlib.h>
 #include "base64.h"
 #include "webserver.h"
+#include <cstring>
 
 #ifdef _WIN32
 #include <windows.h>
@@ -107,7 +108,7 @@ void FormResponse(http_request* r)
 
 		body    = "<h1>Fill a form</h1>";
 		body += "<form name='Filter' action='/nameparams'><p>"
-				"<b> Фильтр: поддерживаются transverse, transpose,"
+				"<b> пїЅпїЅпїЅпїЅпїЅпїЅ: пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ transverse, transpose,"
 				"negate, monochrome, auto-gamma, auto-level </b>"
 				"<br><input name='Filter' type='text' size='40'>"
 				"</p><p><input type='submit' value='Send'>"

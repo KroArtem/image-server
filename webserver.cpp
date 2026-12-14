@@ -104,7 +104,7 @@ void *ProcessRequest(void *ptr_s)
 	SOCKET s = (SOCKET)ptr_s;
   
 	string line = ReceiveLine(s);
-	if (line.empty()) { return 1; }
+	if (line.empty()) { CloseSocket(s); return 0; }
 
 	http_request req;
 
